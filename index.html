@@ -69,15 +69,39 @@
             max-width: 420px;
             background: #ffffff;
             border-radius: 20px;
-            padding: 30px 20px;
+            padding: 35px 20px 25px 20px;
             box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
             text-align: center;
             z-index: 10;
             border: 2px solid #fbcfe8;
         }
+
+        /* Botão Fechar (X) */
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 18px;
+            width: 32px;
+            height: 32px;
+            background: #f1f5f9;
+            color: #64748b;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.2s, color 0.2s;
+        }
+        .close-btn:hover {
+            background: #e2e8f0;
+            color: #0f172a;
+        }
+
         .modal-icon {
             font-size: 40px;
-            margin-bottom: 10px;
+            margin-bottom: 5px;
         }
         .modal-title {
             color: #831843;
@@ -89,7 +113,7 @@
         .modal-desc {
             color: #64748b;
             font-size: 14px;
-            margin-bottom: 25px;
+            margin-bottom: 22px;
             line-height: 1.4;
         }
 
@@ -155,6 +179,9 @@
 
     <!-- Modal em Destaque -->
     <div class="modal-box">
+        <!-- Botão de Fechar inteligente (Leva para a oferta) -->
+        <a href="https://go.hotmart.com/Y107127567R" class="close-btn" title="Cerrar">✕</a>
+
         <div class="modal-icon">🌐</div>
         <h2 class="modal-title">¿Cuál es tu idioma?</h2>
         <p class="modal-desc">Selecciona tu idioma preferido para acceder a la presentación de la capacitación:</p>
