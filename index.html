@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos de Manicura Profesional</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body, html {
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            background-color: #0f172a;
+        }
+
+        /* Fundo simulando a oferta no fundo (Blur) */
+        .bg-simulation {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            filter: blur(10px);
+            opacity: 0.35;
+            background: linear-gradient(135deg, #fff5f7 0%, #fbcfe8 100%);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .bg-header {
+            background: #9d174d;
+            color: white;
+            width: 100%;
+            max-width: 600px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .bg-card {
+            background: white;
+            width: 100%;
+            max-width: 600px;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Máscara de Escurecimento */
+        .overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(15, 23, 42, 0.7);
+            z-index: 2;
+        }
+
+        /* Modal Central de Seleção de Idioma */
+        .modal-box {
+            position: absolute;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            width: 90%;
+            max-width: 420px;
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            z-index: 10;
+            border: 2px solid #fbcfe8;
+        }
+        .modal-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        .modal-title {
+            color: #831843;
+            font-size: 22px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+        .modal-desc {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 25px;
+            line-height: 1.4;
+        }
+
+        /* Botões de Idioma */
+        .lang-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            padding: 16px 20px;
+            margin-bottom: 12px;
+            border-radius: 12px;
+            border: 2px solid #f472b6;
+            background: #ffffff;
+            color: #831843;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .lang-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .lang-btn.featured {
+            background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+            color: white;
+            border: none;
+            box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4);
+        }
+        .flag {
+            font-size: 20px;
+            margin-right: 10px;
+        }
+        .badge {
+            background: rgba(255, 255, 255, 0.3);
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+        .footer-info {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #94a3b8;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Fundo desfocado da oferta -->
+    <div class="bg-simulation">
+        <div class="bg-header">CURSO PROFESIONAL DE MANICURA</div>
+        <div class="bg-card">
+            <h1 style="color:#831843; margin-bottom: 15px;">Aprende Las Mejores Técnicas</h1>
+            <p>Aprende desde cero a nivel profesional en poco tiempo.</p>
+        </div>
+    </div>
+
+    <!-- Escurecimento -->
+    <div class="overlay"></div>
+
+    <!-- Modal em Destaque -->
+    <div class="modal-box">
+        <div class="modal-icon">🌐</div>
+        <h2 class="modal-title">¿Cuál es tu idioma?</h2>
+        <p class="modal-desc">Selecciona tu idioma preferido para acceder a la presentación de la capacitación:</p>
+
+        <!-- Botão Espanhol (Principal) -->
+        <a href="https://go.hotmart.com/Y107127567R" class="lang-btn featured">
+            <span><span class="flag">🇪🇸</span> Español</span>
+            <span class="badge">Oficial</span>
+        </a>
+
+        <!-- Botão Português -->
+        <a href="https://go.hotmart.com/Y107127567R" class="lang-btn">
+            <span><span class="flag">🇧🇷</span> Português</span>
+        </a>
+
+        <!-- Botão Inglês -->
+        <a href="https://go.hotmart.com/Y107127567R" class="lang-btn">
+            <span><span class="flag">🇺🇸</span> English</span>
+        </a>
+
+        <span class="footer-info">🔒 Conexión segura al sitio oficial</span>
+    </div>
+
+</body>
+</html>
